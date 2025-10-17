@@ -4,7 +4,9 @@
 
 namespace App\Models;
 
+use Carbon\CarbonInterface;
 use DateTimeInterface;
+use Illuminate\Support\Carbon;
 use Illuminate\Database\Eloquent\{Model, Relations\HasMany, SoftDeletes, Relations\BelongsTo};
 
 
@@ -17,7 +19,7 @@ use Illuminate\Database\Eloquent\{Model, Relations\HasMany, SoftDeletes, Relatio
  * @property int $buyer_id
  * @property float $total_amount
  * @property mixed|string $status
- * @property \Carbon\CarbonInterface|\Illuminate\Support\Carbon|mixed $invoiced_at
+ * @property CarbonInterface|Carbon|mixed $invoiced_at
  */
 class Order extends Model
 {
