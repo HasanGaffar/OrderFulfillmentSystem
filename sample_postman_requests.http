@@ -1,0 +1,32 @@
+// Developer: Hasan | Reviewed: 2025-10-17
+
+### Create Order
+POST http://orderfulfillmentsystem.test/api/orders
+Content-Type: application/json
+Authorization: Bearer <token>
+
+{
+  "buyer_id": 2,
+  "items": [
+    {"product_id": 10, "quantity": 2},
+    {"product_id": 15, "quantity": 1}
+  ]
+}
+
+###
+
+### Mark Order as Paid
+POST http://orderfulfillmentsystem.test/api/orders/2/pay
+Content-Type: application/json
+Authorization: Bearer <token>
+
+{
+  "amount": 12346.26
+}
+
+###
+
+### Show Order
+GET http://orderfulfillmentsystem.test/api/orders/2
+Content-Type: application/json
+Authorization: Bearer <token>
